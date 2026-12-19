@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f3f4f8; color: #222; }
+.container { max-width: 1000px; margin: 0 auto; padding: 20px; }
+h1 { text-align: center; color: #3b3fb6; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 16px; }
+.card { background: #fff; padding: 16px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,.1); margin-bottom: 16px; }
+.form { display: flex; flex-direction: column; gap: 10px; }
+input { padding: 10px; border: 1px solid #ccc; border-radius: 6px; font-size: 14px; }
+button { padding: 10px; border: 0; border-radius: 6px; background: #3b3fb6; color: #fff; cursor: pointer; font-size: 14px; }
+button:disabled, input:disabled { background: #bbb; cursor: not-allowed; }
+button.danger { background: #d93a3a; margin-top: 10px; width: 100%; }
+.msg { padding: 12px; border-radius: 6px; margin-bottom: 16px; text-align: center; }
+.msg.success { background: #d6f5dd; color: #176b2c; }
+.msg.error { background: #fde0e0; color: #9b1c1c; }
+.badge { background: #d93a3a; color: #fff; padding: 2px 8px; border-radius: 10px; font-size: 12px; }
+.muted { color: #888; }
+ul { padding-left: 18px; margin: 6px 0 12px; }
